@@ -20,16 +20,23 @@ Cette application de bureau développée en Java (Swing) permet d'automatiser la
 • Inscriptions aux séances : inscription réservée aux membres ayant un abonnement valide, dans la limite stricte de 15 participants maximum par séance, avec consultation de la liste des inscrits.
 • Statistiques : suivi des membres actifs, des recettes du mois en cours et des séances les plus demandées.
 
-2. Prérequis et exécution
+2. Prérequis, installation et exécution
 
 • Prérequis : Java Development Kit (JDK 11 ou supérieur). Aucune base de données externe n'est requise (les données sont sauvegardées localement dans sallesport_data.dat).
 
-Lancement depuis un IDE (VS Code, IntelliJ IDEA, NetBeans, Eclipse)
+1. Cloner le dépôt GitHub
 
-1. Cloner le dépôt ou ouvrir le dossier du projet.
-2. Exécuter la méthode main de la classe com.ist.sallesport.ui.Main.
+bash
+git clone https://github.com/fredis412/GROUPE_9_IST_COO_JAVA_2026.git
+cd GROUPE_9_IST_COO_JAVA_2026
+Utilisez le code avec précaution.
 
-Lancement en ligne de commande (Terminal)
+2. Lancer l'application depuis un IDE (VS Code, IntelliJ IDEA, NetBeans, Eclipse)
+
+1. Ouvrir le dossier cloné GROUPE_9_IST_COO_JAVA_2026.
+2. Exécuter la méthode main de la classe com.ist.sallesport.ui.Main pour ouvrir l'interface graphique.
+
+3. Lancer l'application directement (Compilation et exécution)
 
 bash
 javac -encoding UTF-8 -d bin -sourcepath src src/com/ist/sallesport/ui/Main.java
