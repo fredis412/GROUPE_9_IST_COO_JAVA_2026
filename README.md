@@ -36,11 +36,14 @@ Comptes de connexion pour tester
 Utilisez l'un des deux comptes préchargés suivants sur l'écran d'authentification :
 
 Profil	Identifiant	Mot de passe	Droits d'accès
+```bash
 Responsable
 	responsable	admin	Accès complet (tous les modules, coachs, planning et statistiques)
+	```
+	```bash
 Agent d'accueil
 	agent	1234	Membres, abonnements, alertes J-7 et inscriptions aux séances
-
+```
 Comptes de connexion pour testerExporter vers Sheets
 
 Fonctionnalités principales
