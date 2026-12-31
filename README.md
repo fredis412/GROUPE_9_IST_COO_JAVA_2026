@@ -25,10 +25,9 @@ cd GROUPE_9_IST_COO_JAVA_2026
 • Option A — Depuis un IDE (VS Code, IntelliJ, Eclipse, NetBeans) :
 Ouvrir le dossier GROUPE_9_IST_COO_JAVA_2026 et exécuter la méthode main de la classe com.ist.sallesport.ui.Main.
 • Option B — En ligne de commande (Terminal) :
-bash
-javac -encoding UTF-8 -d bin -sourcepath src src/com/ist/sallesport/ui/Main.java
-java -cp bin com.ist.sallesport.ui.Main
-
+```bash
+javac -encoding UTF-8 -d bin -sourcepath src src/com/ist/sallesport/ui/Main.java; java -cp bin com.ist.sallesport.ui.Main
+```
 
 Comptes de connexion pour tester
 
