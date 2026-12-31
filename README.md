@@ -15,10 +15,12 @@ Démarrage rapide (Installation et exécution)
 
 2. Récupérer le projet
 
-bash
+```bash
 git clone https://github.com/fredis412/GROUPE_9_IST_COO_JAVA_2026.git
+```
+```bash
 cd GROUPE_9_IST_COO_JAVA_2026
-
+```
 
 3. Lancer l'application
 
