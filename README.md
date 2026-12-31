@@ -29,7 +29,7 @@ Cette application de bureau développée en Java (Swing) permet d'automatiser la
 bash
 git clone https://github.com/fredis412/GROUPE_9_IST_COO_JAVA_2026.git
 cd GROUPE_9_IST_COO_JAVA_2026
-Utilisez le code avec précaution.
+
 
 2. Lancer l'application depuis un IDE (VS Code, IntelliJ IDEA, NetBeans, Eclipse)
 
